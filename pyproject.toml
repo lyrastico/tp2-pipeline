@@ -1,0 +1,17 @@
+[project]
+name = "tp2-pipeline"
+version = "0.1.0"
+description = "TP2 - Pipeline Open Data"
+requires-python = ">=3.10"
+dependencies = [
+  "httpx",
+  "pandas",
+  "duckdb",
+  "litellm",
+  "python-dotenv",
+  "tenacity",
+  "tqdm",
+  "pyarrow",
+  "pydantic",
+  "pytest"
+]
